@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: admin-service
+  cloud:
+    config:
+      uri: http://config-service.default.svc.cluster.local:8888
+      profile: default
